@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Contact Us</h1>
+    <p>We are here to help you</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main class="container">
+    <section class="content-box">
+        <h2>Get in Touch</h2>
+        <p>Email: support@studentportal.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: College Campus, Andhra Pradesh</p>
+    </section>
+
+    <form class="form-box" id="contactForm">
+        <h2>Send a Message</h2>
+
+        <label for="contactName">Name</label>
+        <input type="text" id="contactName" placeholder="Your name" required>
+
+        <label for="contactEmail">Email</label>
+        <input type="email" id="contactEmail" placeholder="Your email" required>
+
+        <label for="contactMessage">Message</label>
+        <textarea id="contactMessage" rows="5"
+                  placeholder="Write your message" required></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+        <p id="contactStatus" class="message"></p>
+    </form>
+</main>
+
+<footer>© 2026 Student Information Portal</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
